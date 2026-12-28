@@ -1,0 +1,1314 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BNR Brilliant High School | Film Nagar, Hyderabad</title>
+  <meta name="description" content="BNR Brilliant High School in Film Nagar, Hyderabad — Telangana State Board (SSC), English Medium, Co-Educational Day School established in 2007." />
+  <meta property="og:title" content="BNR Brilliant High School | Film Nagar, Hyderabad" />
+  <meta property="og:description" content="Established in 2007, BNR Brilliant High School offers Nursery to Class X (Telangana SSC, English Medium) with a 16:1–20:1 student-teacher ratio in Film Nagar, Hyderabad." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4L8 14v18c0 15 10.2 25.4 24 28 13.8-2.6 24-13 24-28V14L32 4z' fill='%2314213D' stroke='%23C29B48' stroke-width='3'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='bold' fill='%23FAF7F2'%3EBNR%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            parchment: '#F3ECE0',
+            'parchment-deep': '#E8DEC8',
+            navy: '#14213D',
+            'navy-light': '#1E2F54',
+            'navy-deep': '#0E172B',
+            bronze: '#6B4E37',
+            gold: '#C29B48',
+            'gold-soft': '#D8BC79',
+            olive: '#4F6D45',
+            'olive-light': '#6D8F61',
+            'olive-pale': '#EBF1E7',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 24px 60px -24px rgba(20, 33, 61, 0.16)',
+            soft: '0 12px 32px -12px rgba(20, 33, 61, 0.10)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html {
+      background-color: #FAF7F2;
+      color: #14213D;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
+    }
+
+    body {
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Editorial hairline & typography refinements */
+    .text-balance {
+      text-wrap: balance;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .drop-cap::first-letter {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 3.35rem;
+      line-height: 0.85;
+      float: left;
+      margin-right: 0.65rem;
+      margin-top: 0.18rem;
+      color: #14213D;
+      font-weight: 600;
+    }
+
+    /* Smooth subtle nav underline */
+    .nav-link {
+      position: relative;
+      padding-bottom: 4px;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1.5px;
+      background-color: #4F6D45;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    /* Scroll reveal — compositor only, zero-latency fallback */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 650ms cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .js-ready .reveal.will-reveal {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .js-ready .reveal.will-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Tab panel transition */
+    @keyframes panelEnter {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .tab-panel-animate {
+      animation: panelEnter 260ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Drawer transition */
+    .drawer-panel {
+      transform: translateX(100%);
+      transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .drawer-backdrop.is-open .drawer-panel {
+      transform: translateX(0);
+    }
+
+    /* Graceful image fallback styling */
+    .img-fallback-bg {
+      background: linear-gradient(135deg, #14213D 0%, #243652 55%, #4F6D45 100%);
+    }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid #4F6D45;
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal,
+      .js-ready .reveal.will-reveal,
+      .tab-panel-animate,
+      .drawer-panel {
+        transition: none !important;
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ivory text-navy antialiased selection:bg-olive-pale selection:text-navy">
+
+  <!-- Skip to content link for keyboard accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-navy focus:text-ivory focus:px-4 focus:py-2 focus:text-sm focus:font-medium">
+    Skip to main content
+  </a>
+
+  <!-- =========================================================
+       TOP ANNOUNCEMENT STRIP
+       ========================================================= -->
+  <div id="announcement-strip" class="bg-navy text-ivory/95 border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-center md:justify-between gap-4 text-[11px] sm:text-xs tracking-[0.06em]">
+      <p class="truncate">
+        <span>Nursery to Class X</span>
+        <span aria-hidden="true" class="mx-2 text-gold/70">·</span>
+        <span class="hidden sm:inline">Telangana State Board (SSC), English Medium</span>
+        <span aria-hidden="true" class="hidden sm:inline mx-2 text-gold/70">·</span>
+        <span class="tabular-nums">School Code: 36220790264</span>
+      </p>
+      <a href="tel:+919951290727" class="hidden md:inline-flex items-center gap-1.5 text-gold-soft hover:text-ivory transition-colors whitespace-nowrap shrink-0 tabular-nums">
+        <i data-lucide="phone" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        <span>+91 99512 90727</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STICKY HEADER (Single-line Navigation + Responsive Drawer)
+       ========================================================= -->
+  <header id="site-header" class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-navy/10 transition-shadow duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[68px] md:h-[76px] flex items-center justify-between gap-4 lg:gap-8">
+
+      <!-- Brand Emblem & Wordmark -->
+      <a href="#top" class="flex items-center gap-3 shrink-0 group" aria-label="BNR Brilliant High School Home">
+        <!-- Minimal Custom SVG Shield Crest Emblem -->
+        <svg viewBox="0 0 48 56" class="w-9 h-10 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 2.5L4 10.5V26.5C4 40 12.6 49.8 24 53.5C35.4 49.8 44 40 44 26.5V10.5L24 2.5Z" fill="#14213D" stroke="#C29B48" stroke-width="2" />
+          <path d="M24 7.2L8.5 13.4V26.3C8.5 37 15.1 45 24 48.3C32.9 45 39.5 37 39.5 26.3V13.4L24 7.2Z" stroke="#C29B48" stroke-opacity="0.55" stroke-width="1" />
+          <!-- Open book emblem -->
+          <path d="M15 28.5C18 27.1 21.5 27.5 24 29.4C26.5 27.5 30 27.1 33 28.5V35.2C30 34 26.5 34.4 24 36.1C21.5 34.4 18 34 15 35.2V28.5Z" stroke="#FAF7F2" stroke-width="1.4" stroke-linejoin="round" />
+          <line x1="24" y1="29.4" x2="24" y2="36.1" stroke="#C29B48" stroke-width="1.2" />
+          <!-- Refined olive leaf sprig -->
+          <path d="M24 14.5C22 17.5 22 21 24 24C26 21 26 17.5 24 14.5Z" fill="#6D8F61" />
+          <circle cx="24" cy="12.5" r="1.5" fill="#C29B48" />
+        </svg>
+        <span class="font-serif font-semibold text-navy text-[17px] sm:text-lg tracking-[-0.01em] whitespace-nowrap leading-none">
+          BNR Brilliant High School
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-7 text-[13px] font-medium text-navy/80">
+        <a href="#about" class="nav-link hover:text-navy transition-colors whitespace-nowrap shrink-0">About Us</a>
+        <a href="#academics" class="nav-link hover:text-navy transition-colors whitespace-nowrap shrink-0">Academics</a>
+        <a href="#leadership" class="nav-link hover:text-navy transition-colors whitespace-nowrap shrink-0">Leadership</a>
+        <a href="#campus" class="nav-link hover:text-navy transition-colors whitespace-nowrap shrink-0">Campus</a>
+        <a href="#contact" class="nav-link hover:text-navy transition-colors whitespace-nowrap shrink-0">Contact</a>
+      </nav>
+
+      <!-- Desktop CTAs -->
+      <div class="hidden lg:flex items-center gap-2.5 shrink-0">
+        <a href="#campus" class="inline-flex items-center justify-center px-4 py-2 text-xs font-medium tracking-[0.02em] text-ivory bg-olive hover:bg-olive-light rounded-sm transition-colors whitespace-nowrap shrink-0">
+          Campus Life
+        </a>
+        <a href="#contact" class="inline-flex items-center justify-center px-4 py-2 text-xs font-medium tracking-[0.02em] text-ivory bg-navy hover:bg-navy-light rounded-sm transition-colors whitespace-nowrap shrink-0">
+          Contact Us
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-sm border border-navy/15 text-navy hover:bg-parchment transition-colors shrink-0"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="drawer-backdrop fixed inset-0 z-50 hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div id="mobile-drawer-overlay" class="absolute inset-0 bg-navy/55 backdrop-blur-[2px] opacity-0 transition-opacity duration-200"></div>
+    <div class="drawer-panel relative ml-auto w-[min(320px,86vw)] h-full bg-ivory border-l border-navy/10 shadow-editorial flex flex-col justify-between p-6">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-navy/10">
+          <span class="font-serif font-semibold text-base text-navy">Navigation</span>
+          <button
+            type="button"
+            id="mobile-drawer-close"
+            class="inline-flex items-center justify-center w-10 h-10 rounded-sm border border-navy/15 text-navy hover:bg-parchment transition-colors"
+            aria-label="Close navigation menu"
+          >
+            <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <nav aria-label="Mobile navigation links" class="mt-6 flex flex-col divide-y divide-navy/10">
+          <a href="#about" class="mobile-nav-link py-3.5 text-sm font-medium text-navy hover:text-olive transition-colors">About Us</a>
+          <a href="#academics" class="mobile-nav-link py-3.5 text-sm font-medium text-navy hover:text-olive transition-colors">Academics</a>
+          <a href="#leadership" class="mobile-nav-link py-3.5 text-sm font-medium text-navy hover:text-olive transition-colors">Leadership</a>
+          <a href="#campus" class="mobile-nav-link py-3.5 text-sm font-medium text-navy hover:text-olive transition-colors">Campus</a>
+          <a href="#contact" class="mobile-nav-link py-3.5 text-sm font-medium text-navy hover:text-olive transition-colors">Contact</a>
+        </nav>
+
+        <div class="mt-7 flex flex-col gap-3">
+          <a href="#campus" class="mobile-nav-link inline-flex items-center justify-center px-5 py-3 text-sm font-medium text-ivory bg-olive hover:bg-olive-light rounded-sm transition-colors">
+            Campus Life
+          </a>
+          <a href="#contact" class="mobile-nav-link inline-flex items-center justify-center px-5 py-3 text-sm font-medium text-ivory bg-navy hover:bg-navy-light rounded-sm transition-colors">
+            Contact Us
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-navy/10 text-xs text-navy/70 space-y-2">
+        <p class="font-medium text-navy">Film Nagar, Hyderabad</p>
+        <p class="tabular-nums">School Code: 36220790264</p>
+        <a href="tel:+919951290727" class="inline-flex items-center gap-2 text-olive font-medium pt-1 tabular-nums">
+          <i data-lucide="phone" class="w-3.5 h-3.5" aria-hidden="true"></i>
+          <span>+91 99512 90727</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main id="main-content">
+
+    <!-- ───────────────────────────────────────────────────────
+         2. CINEMATIC EDITORIAL HERO
+         ─────────────────────────────────────────────────────── -->
+    <section id="top" class="relative bg-navy-deep">
+      <div class="relative min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] flex items-end overflow-hidden img-fallback-bg">
+        <!-- REPLACE WITH REAL CAMPUS PHOTO: Recommended 1920x1080 wide exterior view of BNR Brilliant High School -->
+        <img
+          src="/src/assets/images/hero_campus_1798390530801.jpg"
+          alt="BNR Brilliant High School serene courtyard and arched campus exterior in golden morning light"
+          referrerpolicy="no-referrer"
+          onerror="this.style.opacity='0'"
+          class="absolute inset-0 w-full h-full object-cover object-[58%_center] scale-[1.01]"
+        />
+        <!-- Warm midnight navy gradient scrim for crisp WCAG AA+ readability -->
+        <div
+          class="absolute inset-0"
+          style="background: linear-gradient(180deg, rgba(14, 23, 43, 0.36) 0%, rgba(20, 33, 61, 0.56) 52%, rgba(14, 23, 43, 0.92) 100%);"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute inset-0"
+          style="background: linear-gradient(90deg, rgba(14, 23, 43, 0.86) 0%, rgba(20, 33, 61, 0.52) 48%, rgba(14, 23, 43, 0.14) 100%);"
+          aria-hidden="true"
+        ></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-20 pb-24 sm:pb-28 lg:pb-32">
+          <div class="max-w-3xl">
+            <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-olive/95 text-ivory text-[11px] font-medium tracking-[0.14em] uppercase border border-ivory/15">
+              EST. 2007 · FILM NAGAR, HYDERABAD
+            </span>
+
+            <h1 class="mt-6 font-serif font-medium text-ivory text-[clamp(2.35rem,4.8vw,4.15rem)] leading-[1.09] tracking-[-0.02em] text-balance">
+              Shaping thoughtful minds with quiet discipline and warmth.
+            </h1>
+
+            <p class="mt-5 text-ivory/85 text-base sm:text-lg leading-relaxed max-w-xl font-normal">
+              A co-educational English medium day school affiliated to the Telangana State Board (SSC), nurturing students from Nursery through Class X in the heart of Film Nagar.
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center gap-3.5">
+              <a href="#about" class="inline-flex items-center gap-2 px-6 py-3.5 bg-ivory text-navy hover:bg-parchment font-medium text-sm rounded-sm transition-colors whitespace-nowrap">
+                <span>About Us</span>
+                <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+              </a>
+              <a href="#academics" class="inline-flex items-center gap-2 px-6 py-3.5 bg-olive hover:bg-olive-light text-ivory font-medium text-sm rounded-sm border border-olive-light/40 transition-colors whitespace-nowrap">
+                <span>Explore Academics</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating 4-Column Quick Stats Bar -->
+      <div class="relative z-20 bg-ivory pb-8 sm:pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-12 sm:-mt-14">
+          <div class="bg-ivory border border-navy/10 shadow-editorial rounded-sm grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-navy/10 lg:divide-x">
+            <div class="p-6 sm:p-7 flex flex-col gap-1">
+              <span class="font-serif text-3xl sm:text-[34px] font-semibold text-navy leading-none tabular-nums">2007</span>
+              <span class="text-xs tracking-[0.08em] uppercase text-bronze mt-1">Established</span>
+              <span class="text-xs text-navy/65">Serving Film Nagar families</span>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col gap-1 border-l border-navy/10 lg:border-l-0">
+              <span class="font-serif text-3xl sm:text-[34px] font-semibold text-navy leading-none">SSC</span>
+              <span class="text-xs tracking-[0.08em] uppercase text-bronze mt-1">Telangana State Board</span>
+              <span class="text-xs text-navy/65">English medium day school</span>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col gap-1">
+              <span class="font-serif text-3xl sm:text-[34px] font-semibold text-olive leading-none tabular-nums">16:1–20:1</span>
+              <span class="text-xs tracking-[0.08em] uppercase text-bronze mt-1">Student–Teacher Ratio</span>
+              <span class="text-xs text-navy/65">Personal classroom attention</span>
+            </div>
+            <div class="p-6 sm:p-7 flex flex-col gap-1 border-l border-navy/10 lg:border-l-0">
+              <span class="font-serif text-3xl sm:text-[34px] font-semibold text-navy leading-none tabular-nums">K – 10</span>
+              <span class="text-xs tracking-[0.08em] uppercase text-bronze mt-1">Grades Offered</span>
+              <span class="text-xs text-navy/65">Nursery through Class X</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────────────────
+         3. ABOUT US SECTION
+         ─────────────────────────────────────────────────────── -->
+    <section id="about" class="scroll-mt-[68px] md:scroll-mt-[76px] py-16 sm:py-24 bg-ivory border-b border-navy/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-stretch">
+
+          <!-- Left Column: Heritage Campus Photography -->
+          <div class="lg:col-span-5 flex flex-col reveal">
+            <figure class="flex-1 flex flex-col">
+              <div class="relative flex-1 min-h-[320px] sm:min-h-[420px] overflow-hidden rounded-sm border border-navy/10 img-fallback-bg">
+                <!-- REPLACE WITH REAL CAMPUS PHOTO: Sunlit campus veranda, corridor, or courtyard photo -->
+                <img
+                  src="/src/assets/images/about_heritage_1798390530407.jpg"
+                  alt="Quiet sunlit school veranda arches overlooking lush courtyard greenery"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.opacity='0'"
+                  class="w-full h-full object-cover lg:absolute lg:inset-0"
+                />
+              </div>
+              <figcaption class="mt-3 text-xs font-serif italic text-navy/65 flex items-center justify-between gap-4">
+                <span>Fig. 01 — Quiet learning corridors and sunlit courtyards</span>
+                <span class="not-italic font-sans text-[11px] tracking-[0.06em] uppercase text-bronze shrink-0">Film Nagar</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Right Column: Editorial About Us Story -->
+          <div class="lg:col-span-7 flex flex-col justify-center reveal">
+            <div class="flex items-center gap-2 text-xs tracking-[0.12em] uppercase text-olive font-medium">
+              <span>About Us</span>
+              <span aria-hidden="true" class="text-gold">·</span>
+              <span>Since 2007</span>
+            </div>
+
+            <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-medium text-navy leading-[1.18] tracking-[-0.015em] text-balance">
+              Rooted in values, built around every child's steady growth.
+            </h2>
+
+            <div class="mt-6 space-y-5 text-[15px] sm:text-base text-navy/80 leading-[1.78] max-w-2xl">
+              <p class="drop-cap">
+                Founded in 2007 in Swamy Vivekananda Nagar, Film Nagar, BNR Brilliant High School was established with a clear purpose: to give neighbourhood families a calm, structured, and deeply caring academic home. We believe excellence is rarely hurried—it grows naturally where expectations are clear, classrooms are attentive, and teachers know every student by name.
+              </p>
+              <p>
+                Following the Telangana State Board (SSC) curriculum in English medium, our co-educational day school balances foundational literacy and numeracy with scientific curiosity, creative expression, and everyday character. Operating with a deliberate 16:1–20:1 student–teacher ratio, students receive the encouragement to ask questions openly and the discipline to carry their work to completion.
+              </p>
+            </div>
+
+            <!-- Quiet Editorial Values Grid (Hairline Separated, No Nested Cards) -->
+            <dl class="mt-10 pt-8 border-t border-navy/10 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-6">
+              <div>
+                <dt class="font-serif text-lg font-medium text-navy">01. Personal Attention</dt>
+                <dd class="mt-1 text-sm text-navy/70 leading-relaxed">
+                  Measured class sizes ensure educators track comprehension closely and support each learner's pace.
+                </dd>
+              </div>
+              <div>
+                <dt class="font-serif text-lg font-medium text-navy">02. Grounded Discipline</dt>
+                <dd class="mt-1 text-sm text-navy/70 leading-relaxed">
+                  Punctuality, courtesy, and respect for peers are woven calmly into the rhythm of the school day.
+                </dd>
+              </div>
+              <div>
+                <dt class="font-serif text-lg font-medium text-navy">03. Structured SSC Rigour</dt>
+                <dd class="mt-1 text-sm text-navy/70 leading-relaxed">
+                  Strong conceptual grounding from Nursery through Class X prepares students confidently for board examinations.
+                </dd>
+              </div>
+              <div>
+                <dt class="font-serif text-lg font-medium text-navy">04. Balanced Day Rhythm</dt>
+                <dd class="mt-1 text-sm text-navy/70 leading-relaxed">
+                  Academics are paired with yoga, sports, art, music, dance, and drama during regular school hours (8:00 AM – 2:00 PM).
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────────────────
+         4. ACADEMICS (Interactive Stage Tabs)
+         ─────────────────────────────────────────────────────── -->
+    <section id="academics" class="scroll-mt-[68px] md:scroll-mt-[76px] py-16 sm:py-24 bg-parchment border-b border-navy/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 reveal">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-2 text-xs tracking-[0.12em] uppercase text-olive font-medium">
+              <span>Academics</span>
+              <span aria-hidden="true" class="text-gold">·</span>
+              <span>Telangana State Board (SSC)</span>
+            </div>
+            <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-medium text-navy leading-[1.18] tracking-[-0.015em] text-balance">
+              A measured progression from Nursery through Class X.
+            </h2>
+          </div>
+          <p class="text-sm text-navy/70 max-w-sm leading-relaxed">
+            English medium instruction paired with small class cohorts (16:1–20:1) so core habits build securely at each stage.
+          </p>
+        </div>
+
+        <!-- Interactive Stage Tab Switcher -->
+        <div
+          role="tablist"
+          aria-label="Academic stages"
+          class="mt-10 grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5 sm:gap-2 p-1.5 bg-ivory border border-navy/10 rounded-sm w-full lg:w-fit"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="tab-foundation"
+            aria-selected="true"
+            aria-controls="panel-foundation"
+            data-stage="foundation"
+            class="academic-tab px-2.5 sm:px-4 py-2.5 text-[11px] sm:text-[13px] leading-tight font-medium rounded-sm transition-colors text-center sm:whitespace-nowrap bg-olive text-ivory"
+          >
+            Foundation (Nursery–UKG)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-primary"
+            aria-selected="false"
+            aria-controls="panel-primary"
+            data-stage="primary"
+            class="academic-tab px-2.5 sm:px-4 py-2.5 text-[11px] sm:text-[13px] leading-tight font-medium rounded-sm transition-colors text-center sm:whitespace-nowrap text-navy/75 hover:text-navy hover:bg-parchment/60"
+          >
+            Primary (Classes I–V)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-upper-primary"
+            aria-selected="false"
+            aria-controls="panel-upper-primary"
+            data-stage="upper-primary"
+            class="academic-tab px-2.5 sm:px-4 py-2.5 text-[11px] sm:text-[13px] leading-tight font-medium rounded-sm transition-colors text-center sm:whitespace-nowrap text-navy/75 hover:text-navy hover:bg-parchment/60"
+          >
+            Upper Primary (VI–VIII)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-secondary"
+            aria-selected="false"
+            aria-controls="panel-secondary"
+            data-stage="secondary"
+            class="academic-tab px-2.5 sm:px-4 py-2.5 text-[11px] sm:text-[13px] leading-tight font-medium rounded-sm transition-colors text-center sm:whitespace-nowrap text-navy/75 hover:text-navy hover:bg-parchment/60"
+          >
+            Secondary (Classes IX–X)
+          </button>
+        </div>
+
+        <!-- Tab Content Container -->
+        <div class="mt-8 border border-navy/10 bg-ivory rounded-sm overflow-hidden">
+
+          <!-- Panel 1: Foundation -->
+          <div id="panel-foundation" role="tabpanel" aria-labelledby="tab-foundation" class="academic-panel p-7 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+              <div class="lg:col-span-5">
+                <p class="text-xs tracking-[0.12em] uppercase text-bronze font-medium">Stage 01 · Early Years</p>
+                <h3 class="mt-2 font-serif text-2xl sm:text-3xl font-medium text-navy">Foundation (Nursery–UKG)</h3>
+                <p class="mt-4 text-[15px] text-navy/78 leading-[1.75]">
+                  Gentle, joyful mornings built around phonics, number sense, storytelling, and fine-motor discovery. Children grow comfortable in a warm classroom routine while building confidence in speaking and listening.
+                </p>
+                <div class="mt-6 pt-5 border-t border-navy/10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-navy/70">
+                  <span>Grades: Nursery, LKG, UKG</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Ratio: 16:1–20:1</span>
+                </div>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 pt-2 lg:pt-0 lg:border-l lg:border-navy/10 lg:pl-10">
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Early Literacy &amp; Phonics</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Guided reading habits, vocabulary games, rhyme, and joyful spoken English from the very first term.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Number Discovery</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Tactile counting, shapes, patterns, and comparison activities that turn early arithmetic into curiosity.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10 sm:border-b-0 sm:pb-0">
+                  <h4 class="font-serif text-lg font-medium text-navy">Creative Expression</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Art, craft, music, movement, and simple dramatic play that strengthen coordination and imagination.</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-lg font-medium text-navy">Social Warmth &amp; Routine</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Sharing, listening, tidy habits, and calm transitions nurtured with attentive educator care.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Primary -->
+          <div id="panel-primary" role="tabpanel" aria-labelledby="tab-primary" class="academic-panel hidden p-7 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+              <div class="lg:col-span-5">
+                <p class="text-xs tracking-[0.12em] uppercase text-bronze font-medium">Stage 02 · Core Foundations</p>
+                <h3 class="mt-2 font-serif text-2xl sm:text-3xl font-medium text-navy">Primary (Classes I–V)</h3>
+                <p class="mt-4 text-[15px] text-navy/78 leading-[1.75]">
+                  These formative years anchor strong reading comprehension, clear written expression, mathematical fluency, and environmental awareness—encouraging steady homework habits and active library engagement.
+                </p>
+                <div class="mt-6 pt-5 border-t border-navy/10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-navy/70">
+                  <span>Grades: Classes I to V</span>
+                  <span aria-hidden="true">·</span>
+                  <span>English Medium · SSC</span>
+                </div>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 pt-2 lg:pt-0 lg:border-l lg:border-navy/10 lg:pl-10">
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Language &amp; Reading</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Grammar precision, handwriting clarity, reading aloud, and structured composition in English and regional languages.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Conceptual Mathematics</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Number operations, fractions, measurement, and word-problem reasoning practised step by step.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10 sm:border-b-0 sm:pb-0">
+                  <h4 class="font-serif text-lg font-medium text-navy">Science &amp; Environment</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Observation-led EVS and general science connecting everyday surroundings with structured inquiry.</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-lg font-medium text-navy">Active Co-Curriculars</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Scheduled computer literacy, yoga, indoor/outdoor games, art, music, and stage confidence.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Upper Primary -->
+          <div id="panel-upper-primary" role="tabpanel" aria-labelledby="tab-upper-primary" class="academic-panel hidden p-7 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+              <div class="lg:col-span-5">
+                <p class="text-xs tracking-[0.12em] uppercase text-bronze font-medium">Stage 03 · Expanding Horizons</p>
+                <h3 class="mt-2 font-serif text-2xl sm:text-3xl font-medium text-navy">Upper Primary (Classes VI–VIII)</h3>
+                <p class="mt-4 text-[15px] text-navy/78 leading-[1.75]">
+                  Students transition into subject-specialist teaching with regular laboratory exposure, structured note-making, analytical thinking, and thoughtful discussion across sciences, mathematics, and humanities.
+                </p>
+                <div class="mt-6 pt-5 border-t border-navy/10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-navy/70">
+                  <span>Grades: Classes VI to VIII</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Lab &amp; Library Integrated</span>
+                </div>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 pt-2 lg:pt-0 lg:border-l lg:border-navy/10 lg:pl-10">
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Subject Depth &amp; Labs</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Guided hands-on demonstrations in the Science Lab and structured digital practice in the Computer Lab.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Analytical Mathematics</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Algebraic reasoning, geometry, data handling, and logical problem solving introduced calmly.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10 sm:border-b-0 sm:pb-0">
+                  <h4 class="font-serif text-lg font-medium text-navy">Social Studies &amp; Civics</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Balanced exploration of history, geography, and civic responsibility fostering informed citizenship.</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-lg font-medium text-navy">Independent Study Skills</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Note-taking discipline, periodic assessments, and collaborative projects that cultivate accountability.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Secondary -->
+          <div id="panel-secondary" role="tabpanel" aria-labelledby="tab-secondary" class="academic-panel hidden p-7 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+              <div class="lg:col-span-5">
+                <p class="text-xs tracking-[0.12em] uppercase text-bronze font-medium">Stage 04 · Board Preparation</p>
+                <h3 class="mt-2 font-serif text-2xl sm:text-3xl font-medium text-navy">Secondary (Classes IX–X)</h3>
+                <p class="mt-4 text-[15px] text-navy/78 leading-[1.75]">
+                  Focused, calm mentorship for the Telangana State Board SSC examinations. Regular concept reviews, practical laboratory mastery, and individual faculty feedback help every student perform with composure.
+                </p>
+                <div class="mt-6 pt-5 border-t border-navy/10 flex flex-wrap gap-x-6 gap-y-2 text-xs text-navy/70">
+                  <span>Grades: Classes IX &amp; X</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Telangana SSC Board</span>
+                </div>
+              </div>
+              <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6 pt-2 lg:pt-0 lg:border-l lg:border-navy/10 lg:pl-10">
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">SSC Board Mastery</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Systematic syllabus pacing, model papers, and thorough revision cycles without unnecessary panic.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10">
+                  <h4 class="font-serif text-lg font-medium text-navy">Individual Mentoring</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Close faculty attention enabled by our 16:1–20:1 ratio identifies gaps early and builds confidence.</p>
+                </div>
+                <div class="pb-5 border-b border-navy/10 sm:border-b-0 sm:pb-0">
+                  <h4 class="font-serif text-lg font-medium text-navy">Practical Lab Competency</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Hands-on reinforcement of physics, chemistry, biology, and computing principles tied directly to theory.</p>
+                </div>
+                <div>
+                  <h4 class="font-serif text-lg font-medium text-navy">Well-Being &amp; Balance</h4>
+                  <p class="mt-1.5 text-sm text-navy/70 leading-relaxed">Yoga, outdoor sports, and attentive parent-teacher communication keep senior students grounded and healthy.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────────────────
+         5. LEADERSHIP MESSAGES (Chairman & Principal)
+         ─────────────────────────────────────────────────────── -->
+    <section id="leadership" class="scroll-mt-[68px] md:scroll-mt-[76px] py-16 sm:py-24 bg-ivory border-b border-navy/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl reveal">
+          <div class="flex items-center gap-2 text-xs tracking-[0.12em] uppercase text-olive font-medium">
+            <span>Leadership</span>
+            <span aria-hidden="true" class="text-gold">·</span>
+            <span>Stewardship &amp; Care</span>
+          </div>
+          <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-medium text-navy leading-[1.18] tracking-[-0.015em] text-balance">
+            Guiding the school with steady vision and personal warmth.
+          </h2>
+        </div>
+
+        <!-- Two Dignified Editorial Leadership Profiles -->
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+          <!-- CHAIRMAN: Balina Veera Reddy -->
+          <article class="bg-parchment/55 border border-navy/10 rounded-sm p-7 sm:p-9 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-6 pb-7 border-b border-navy/10">
+                <div
+                  class="relative w-28 h-32 sm:w-32 sm:h-36 shrink-0 bg-navy border border-gold/45 rounded-sm flex flex-col items-center justify-center p-2 text-center select-none"
+                  role="img"
+                  aria-label="Monogram portrait placeholder for Chairman Balina Veera Reddy"
+                >
+                  <div class="w-full h-full border border-gold/30 flex flex-col items-center justify-center">
+                    <span class="font-serif text-3xl font-medium tracking-[0.06em] text-ivory">BVR</span>
+                    <span class="mt-2 text-[9px] tracking-[0.12em] uppercase text-gold-soft leading-tight px-1">Chairman</span>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-xs tracking-[0.12em] uppercase text-olive font-medium">Message from the Chairman</p>
+                  <h3 class="mt-1.5 font-serif text-2xl sm:text-[26px] font-semibold text-navy leading-tight">
+                    Balina Veera Reddy
+                  </h3>
+                  <p class="mt-1 text-sm text-bronze font-medium">Chairman · BNR Brilliant High School</p>
+                  <p class="mt-2 text-xs text-navy/55">Monogram emblem</p>
+                </div>
+              </div>
+
+              <blockquote class="mt-7 font-serif italic text-lg sm:text-[19px] text-navy/90 leading-relaxed">
+                “A school endures not merely by the lessons taught within its walls, but by the character and self-reliance its students carry into the world.”
+              </blockquote>
+
+              <div class="mt-5 space-y-4 text-[15px] text-navy/78 leading-[1.75]">
+                <p>
+                  When we began BNR Brilliant High School in 2007, our conviction was simple: every family in Film Nagar deserves an institution built on integrity, consistent academic standards, and genuine accountability. Over the years, we have stayed focused on strengthening the fundamentals rather than chasing passing trends.
+                </p>
+                <p>
+                  Together with our dedicated faculty and supportive parents, we remain committed to providing a calm, respectful environment where young learners grow into responsible, thoughtful citizens.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-navy/10 flex items-center justify-between text-xs text-navy/60">
+              <span class="font-serif italic text-sm text-navy">— Balina Veera Reddy</span>
+              <span class="tracking-[0.08em] uppercase">Est. 2007</span>
+            </div>
+          </article>
+
+          <!-- PRINCIPAL: Balina Madhavi Reddy -->
+          <article class="bg-parchment/55 border border-navy/10 rounded-sm p-7 sm:p-9 flex flex-col justify-between reveal">
+            <div>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-6 pb-7 border-b border-navy/10">
+                <div
+                  class="relative w-28 h-32 sm:w-32 sm:h-36 shrink-0 bg-olive border border-gold/45 rounded-sm flex flex-col items-center justify-center p-2 text-center select-none"
+                  role="img"
+                  aria-label="Monogram portrait placeholder for Principal Balina Madhavi Reddy"
+                >
+                  <div class="w-full h-full border border-ivory/35 flex flex-col items-center justify-center">
+                    <span class="font-serif text-3xl font-medium tracking-[0.06em] text-ivory">BMR</span>
+                    <span class="mt-2 text-[9px] tracking-[0.12em] uppercase text-ivory/85 leading-tight px-1">Principal</span>
+                  </div>
+                </div>
+
+                <div>
+                  <p class="text-xs tracking-[0.12em] uppercase text-olive font-medium">Message from the Principal</p>
+                  <h3 class="mt-1.5 font-serif text-2xl sm:text-[26px] font-semibold text-navy leading-tight">
+                    Balina Madhavi Reddy
+                  </h3>
+                  <p class="mt-1 text-sm text-bronze font-medium">Principal · BNR Brilliant High School</p>
+                  <p class="mt-2 text-xs text-navy/55">Monogram emblem</p>
+                </div>
+              </div>
+
+              <blockquote class="mt-7 font-serif italic text-lg sm:text-[19px] text-navy/90 leading-relaxed">
+                “True learning begins when a child feels safe to be curious, supported through challenges, and proud of steady effort.”
+              </blockquote>
+
+              <div class="mt-5 space-y-4 text-[15px] text-navy/78 leading-[1.75]">
+                <p>
+                  Every morning at 8:00 AM, our classrooms open to bright minds at very different stages of their journey—from our youngest Nursery learners discovering letters and rhythm to Class X students preparing for the Telangana SSC examinations with quiet composure.
+                </p>
+                <p>
+                  Our teachers strive to balance clear academic guidance with empathy, encouraging every student to participate in reading, laboratories, sports, yoga, and the performing arts. We look forward to welcoming families to our school community.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-navy/10 flex items-center justify-between text-xs text-navy/60">
+              <span class="font-serif italic text-sm text-navy">— Balina Madhavi Reddy</span>
+              <span class="tracking-[0.08em] uppercase">Academic Office</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────────────────────────────────────
+         6. CAMPUS LIFE (Non-Photo Editorial Overview)
+         ─────────────────────────────────────────────────────── -->
+    <section id="campus" class="scroll-mt-[68px] md:scroll-mt-[76px] py-16 sm:py-24 bg-parchment/60 border-b border-navy/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 reveal">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-2 text-xs tracking-[0.12em] uppercase text-olive font-medium">
+              <span>Campus Life</span>
+              <span aria-hidden="true" class="text-gold">·</span>
+              <span>Spaces for Learning</span>
+            </div>
+            <h2 class="mt-3 font-serif text-3xl sm:text-4xl font-medium text-navy leading-[1.18] tracking-[-0.015em] text-balance">
+              Thoughtful spaces designed for quiet focus and active play.
+            </h2>
+          </div>
+          <p class="text-sm text-navy/70 max-w-sm leading-relaxed">
+            Dedicated facilities supporting academic focus, physical well-being, and creative expression throughout the school day.
+          </p>
+        </div>
+
+        <!-- 4-Card Campus Facilities Overview Grid (Zero Photos) -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- Card 1: Classrooms -->
+          <article class="flex flex-col justify-between bg-ivory border border-navy/10 rounded-sm p-6 sm:p-7 reveal">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-olive-pale text-olive border border-olive/15">
+                  <i data-lucide="monitor" class="w-5 h-5" aria-hidden="true"></i>
+                </span>
+                <span class="text-[11px] tracking-[0.1em] uppercase text-bronze tabular-nums">01 · Learning</span>
+              </div>
+              <h3 class="mt-5 font-serif text-xl font-medium text-navy">Classrooms</h3>
+              <p class="mt-2 text-xs sm:text-[13px] text-navy/72 leading-relaxed">
+                Well-ventilated interactive classrooms arranged for attentive teaching, open questions, and steady daily focus.
+              </p>
+            </div>
+            <p class="mt-6 pt-4 border-t border-navy/10 text-[11px] tracking-[0.06em] uppercase text-olive font-medium tabular-nums">
+              16:1–20:1 Cohort Ratio
+            </p>
+          </article>
+
+          <!-- Card 2: Library -->
+          <article class="flex flex-col justify-between bg-ivory border border-navy/10 rounded-sm p-6 sm:p-7 reveal">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-olive-pale text-olive border border-olive/15">
+                  <i data-lucide="book-open" class="w-5 h-5" aria-hidden="true"></i>
+                </span>
+                <span class="text-[11px] tracking-[0.1em] uppercase text-bronze tabular-nums">02 · Reading</span>
+              </div>
+              <h3 class="mt-5 font-serif text-xl font-medium text-navy">Library</h3>
+              <p class="mt-2 text-xs sm:text-[13px] text-navy/72 leading-relaxed">
+                A serene reading room cultivating quiet reflection, reference skills, and a lasting habit of independent reading.
+              </p>
+            </div>
+            <p class="mt-6 pt-4 border-t border-navy/10 text-[11px] tracking-[0.06em] uppercase text-olive font-medium">
+              Quiet Reading Sanctuary
+            </p>
+          </article>
+
+          <!-- Card 3: Science & Computer Labs -->
+          <article class="flex flex-col justify-between bg-ivory border border-navy/10 rounded-sm p-6 sm:p-7 reveal">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-olive-pale text-olive border border-olive/15">
+                  <i data-lucide="flask-conical" class="w-5 h-5" aria-hidden="true"></i>
+                </span>
+                <span class="text-[11px] tracking-[0.1em] uppercase text-bronze tabular-nums">03 · Discovery</span>
+              </div>
+              <h3 class="mt-5 font-serif text-xl font-medium text-navy">Science &amp; Computer Labs</h3>
+              <p class="mt-2 text-xs sm:text-[13px] text-navy/72 leading-relaxed">
+                Practical spaces for safe scientific experimentation, guided observation, and foundational digital fluency.
+              </p>
+            </div>
+            <p class="mt-6 pt-4 border-t border-navy/10 text-[11px] tracking-[0.06em] uppercase text-olive font-medium">
+              Hands-On Practical Learning
+            </p>
+          </article>
+
+          <!-- Card 4: Playground & Sports -->
+          <article class="flex flex-col justify-between bg-ivory border border-navy/10 rounded-sm p-6 sm:p-7 reveal">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <span class="inline-flex items-center justify-center w-11 h-11 rounded-sm bg-olive-pale text-olive border border-olive/15">
+                  <i data-lucide="trophy" class="w-5 h-5" aria-hidden="true"></i>
+                </span>
+                <span class="text-[11px] tracking-[0.1em] uppercase text-bronze tabular-nums">04 · Athletics</span>
+              </div>
+              <h3 class="mt-5 font-serif text-xl font-medium text-navy">Playground &amp; Sports</h3>
+              <p class="mt-2 text-xs sm:text-[13px] text-navy/72 leading-relaxed">
+                Open grounds supporting physical fitness, sportsmanship, indoor &amp; outdoor games, and structured morning yoga.
+              </p>
+            </div>
+            <p class="mt-6 pt-4 border-t border-navy/10 text-[11px] tracking-[0.06em] uppercase text-olive font-medium">
+              Sports, Games &amp; Yoga
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Dark Navy-to-Olive Gradient Co-Curriculars & Facilities Strip -->
+        <div
+          class="mt-12 rounded-sm p-8 sm:p-10 text-ivory reveal"
+          style="background: linear-gradient(125deg, #14213D 0%, #1B2D42 56%, #4F6D45 100%);"
+        >
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 pb-7 border-b border-ivory/15">
+            <div>
+              <p class="text-[11px] tracking-[0.14em] uppercase text-gold-soft font-medium">Facilities &amp; Co-Curriculars</p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[28px] font-medium leading-tight">
+                Nurturing mind, body, and creative expression.
+              </h3>
+            </div>
+            <p class="text-sm text-ivory/80 max-w-sm leading-relaxed">
+              Every student has access to supervised academic facilities, wellness support, and creative activities during the school day.
+            </p>
+          </div>
+
+          <ul class="mt-7 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-3.5 text-sm text-ivory/90">
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="monitor" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Interactive Classrooms</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="book-open" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Library</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="flask-conical" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Science Lab</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="laptop" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Computer Lab</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="trees" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Playground</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="heart-pulse" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Medical Support</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="trophy" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Indoor &amp; Outdoor Sports</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="sun" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Yoga</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="palette" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Art &amp; Craft</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="music" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Music</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="sparkles" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Dance</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i data-lucide="drama" class="w-4 h-4 text-gold-soft shrink-0" aria-hidden="true"></i>
+              <span>Drama</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       8. REFINED MIDNIGHT NAVY FOOTER
+       ========================================================= -->
+  <footer id="contact" class="scroll-mt-[68px] md:scroll-mt-[76px] bg-navy text-ivory border-t border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 xl:gap-12 pb-12 border-b border-ivory/15">
+
+        <!-- Column 1: Crest & Identity -->
+        <div class="lg:col-span-4">
+          <div class="flex items-center gap-3">
+            <svg viewBox="0 0 48 56" class="w-9 h-10 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M24 2.5L4 10.5V26.5C4 40 12.6 49.8 24 53.5C35.4 49.8 44 40 44 26.5V10.5L24 2.5Z" fill="#0E172B" stroke="#C29B48" stroke-width="2" />
+              <path d="M15 28.5C18 27.1 21.5 27.5 24 29.4C26.5 27.5 30 27.1 33 28.5V35.2C30 34 26.5 34.4 24 36.1C21.5 34.4 18 34 15 35.2V28.5Z" stroke="#FAF7F2" stroke-width="1.4" stroke-linejoin="round" />
+              <line x1="24" y1="29.4" x2="24" y2="36.1" stroke="#C29B48" stroke-width="1.2" />
+              <path d="M24 14.5C22 17.5 22 21 24 24C26 21 26 17.5 24 14.5Z" fill="#6D8F61" />
+              <circle cx="24" cy="12.5" r="1.5" fill="#C29B48" />
+            </svg>
+            <div>
+              <p class="font-serif text-xl font-semibold text-ivory leading-tight">BNR Brilliant High School</p>
+              <p class="text-[11px] tracking-[0.1em] uppercase text-gold-soft mt-0.5">Est. 2007 · Film Nagar, Hyderabad</p>
+            </div>
+          </div>
+
+          <p class="mt-5 text-sm text-ivory/75 leading-relaxed max-w-xs">
+            Telangana State Board (SSC), English Medium, Co-Educational Day School offering Nursery through Class X.
+          </p>
+
+          <p class="mt-4 text-xs tracking-[0.06em] text-gold-soft tabular-nums">
+            School Code: 36220790264
+          </p>
+
+          <div class="mt-6">
+            <a
+              href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x3bcb96c7c57d187b:0x41d237258ad9530b"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 bg-ivory/10 hover:bg-olive border border-ivory/20 hover:border-olive text-ivory text-xs font-medium rounded-sm transition-colors whitespace-nowrap"
+            >
+              <i data-lucide="map-pin" class="w-3.5 h-3.5" aria-hidden="true"></i>
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Address & Transit -->
+        <div class="lg:col-span-3 space-y-5">
+          <div>
+            <h3 class="text-xs tracking-[0.12em] uppercase text-gold-soft font-medium">Campus Address</h3>
+            <address class="mt-2.5 not-italic text-sm text-ivory/80 leading-relaxed">
+              8-3-228/82/Svn/115, Swamy Vivekananda Nagar, Road No. 7, Film Nagar (CC65+9JX, Deen Dayal Nagar, Hakimpet), Hyderabad, Telangana 500096
+              <span class="block mt-1 text-ivory/65 text-xs">Opposite Round Table High School</span>
+            </address>
+          </div>
+
+          <div>
+            <h3 class="text-xs tracking-[0.12em] uppercase text-gold-soft font-medium">Nearby Transit</h3>
+            <ul class="mt-2 space-y-1 text-xs sm:text-[13px] text-ivory/75 leading-relaxed">
+              <li>Film Nagar Twd Darga bus stop (2 min walk)</li>
+              <li>Jubilee Hills Check Post Metro (~2 km)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Column 3: Contact & Timings -->
+        <div class="lg:col-span-3 space-y-5">
+          <div>
+            <h3 class="text-xs tracking-[0.12em] uppercase text-gold-soft font-medium">Contact</h3>
+            <ul class="mt-2.5 space-y-2 text-sm text-ivory/85">
+              <li>
+                <a href="tel:+919951290727" class="hover:text-gold-soft transition-colors tabular-nums">+91 99512 90727</a>
+              </li>
+              <li>
+                <a href="mailto:veerareddy.kts@gmail.com" class="hover:text-gold-soft transition-colors whitespace-nowrap">veerareddy.kts@gmail.com</a>
+              </li>
+              <li>
+                <a href="https://wa.me/919951290727" target="_blank" rel="noopener noreferrer" class="hover:text-gold-soft transition-colors">WhatsApp Desk</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-xs tracking-[0.12em] uppercase text-gold-soft font-medium">Timings</h3>
+            <ul class="mt-2 space-y-1 text-xs sm:text-[13px] text-ivory/75 tabular-nums">
+              <li>School: 8:00 AM – 2:00 PM</li>
+              <li>Office: 8:00 AM – 4:00 PM</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Column 4: Quick Links -->
+        <div class="lg:col-span-2">
+          <h3 class="text-xs tracking-[0.12em] uppercase text-gold-soft font-medium">Quick Links</h3>
+          <ul class="mt-2.5 space-y-2 text-sm text-ivory/80">
+            <li><a href="#about" class="hover:text-gold-soft transition-colors">About Us</a></li>
+            <li><a href="#academics" class="hover:text-gold-soft transition-colors">Academics</a></li>
+            <li><a href="#leadership" class="hover:text-gold-soft transition-colors">Leadership</a></li>
+            <li><a href="#campus" class="hover:text-gold-soft transition-colors">Campus Life</a></li>
+            <li><a href="#contact" class="hover:text-gold-soft transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-ivory/55">
+        <p>© 2026 BNR Brilliant High School, Film Nagar, Hyderabad. All rights reserved.</p>
+        <p class="tabular-nums">Chairman: Balina Veera Reddy · Principal: Balina Madhavi Reddy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       VANILLA JAVASCRIPT (Accessible, Zero-Dependency)
+       ========================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------------------------------------------------------
+         INITIALIZE LUCIDE ICONS
+         --------------------------------------------------------- */
+      function initIcons() {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      }
+
+      /* ---------------------------------------------------------
+         STICKY HEADER ELEVATION & ACTIVE NAV HIGHLIGHTING
+         --------------------------------------------------------- */
+      var siteHeader = document.getElementById('site-header');
+      function updateHeaderShadow() {
+        if (!siteHeader) return;
+        if (window.scrollY > 12) {
+          siteHeader.classList.add('shadow-soft');
+        } else {
+          siteHeader.classList.remove('shadow-soft');
+        }
+      }
+      window.addEventListener('scroll', updateHeaderShadow, { passive: true });
+      updateHeaderShadow();
+
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('header nav .nav-link'));
+      var sections = navLinks
+        .map(function (link) {
+          var id = link.getAttribute('href');
+          return id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+        })
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && sections.length > 0) {
+        var navObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                var targetId = '#' + entry.target.id;
+                navLinks.forEach(function (link) {
+                  link.classList.toggle('is-active', link.getAttribute('href') === targetId);
+                });
+              }
+            });
+          },
+          { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+        );
+        sections.forEach(function (sec) { navObserver.observe(sec); });
+      }
+
+      /* ---------------------------------------------------------
+         SUBTLE SCROLL REVEAL (Progressive Enhancement)
+         --------------------------------------------------------- */
+      document.documentElement.classList.add('js-ready');
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        revealEls.forEach(function (el) {
+          var rect = el.getBoundingClientRect();
+          if (rect.top > window.innerHeight * 0.92) {
+            el.classList.add('will-reveal');
+          } else {
+            el.classList.add('is-visible');
+          }
+        });
+        var revealObserver = new IntersectionObserver(
+          function (entries, observer) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealEls.forEach(function (el) {
+          if (el.classList.contains('will-reveal')) revealObserver.observe(el);
+        });
+      }
+
+      /* ---------------------------------------------------------
+         MOBILE NAVIGATION DRAWER
+         --------------------------------------------------------- */
+      var mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      var mobileDrawer = document.getElementById('mobile-drawer');
+      var mobileDrawerOverlay = document.getElementById('mobile-drawer-overlay');
+      var mobileDrawerClose = document.getElementById('mobile-drawer-close');
+      var mobileNavLinks = Array.prototype.slice.call(document.querySelectorAll('.mobile-nav-link'));
+      var lastDrawerTrigger = null;
+
+      function openDrawer() {
+        if (!mobileDrawer) return;
+        lastDrawerTrigger = document.activeElement;
+        mobileDrawer.classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        requestAnimationFrame(function () {
+          mobileDrawer.classList.add('is-open');
+          if (mobileDrawerOverlay) mobileDrawerOverlay.classList.replace('opacity-0', 'opacity-100');
+          if (mobileDrawerClose) mobileDrawerClose.focus();
+        });
+      }
+
+      function closeDrawer() {
+        if (!mobileDrawer || mobileDrawer.classList.contains('hidden')) return;
+        mobileDrawer.classList.remove('is-open');
+        if (mobileDrawerOverlay) mobileDrawerOverlay.classList.replace('opacity-100', 'opacity-0');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        setTimeout(function () {
+          mobileDrawer.classList.add('hidden');
+          if (lastDrawerTrigger && typeof lastDrawerTrigger.focus === 'function') {
+            lastDrawerTrigger.focus();
+          }
+        }, 220);
+      }
+
+      if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openDrawer);
+      if (mobileDrawerClose) mobileDrawerClose.addEventListener('click', closeDrawer);
+      if (mobileDrawerOverlay) mobileDrawerOverlay.addEventListener('click', closeDrawer);
+      mobileNavLinks.forEach(function (link) {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      /* ---------------------------------------------------------
+         ACADEMIC PATHWAY TABS (Keyboard Accessible)
+         --------------------------------------------------------- */
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.academic-tab'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.academic-panel'));
+
+      function activateTab(stage, shouldFocus) {
+        tabs.forEach(function (tab) {
+          var isSelected = tab.getAttribute('data-stage') === stage;
+          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          tab.tabIndex = isSelected ? 0 : -1;
+          if (isSelected) {
+            tab.classList.add('bg-olive', 'text-ivory');
+            tab.classList.remove('text-navy/75', 'hover:text-navy', 'hover:bg-parchment/60');
+            if (shouldFocus) tab.focus();
+          } else {
+            tab.classList.remove('bg-olive', 'text-ivory');
+            tab.classList.add('text-navy/75', 'hover:text-navy', 'hover:bg-parchment/60');
+          }
+        });
+
+        panels.forEach(function (panel) {
+          var isMatch = panel.id === 'panel-' + stage;
+          if (isMatch) {
+            panel.classList.remove('hidden');
+            panel.classList.remove('tab-panel-animate');
+            void panel.offsetWidth;
+            panel.classList.add('tab-panel-animate');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      }
+
+      tabs.forEach(function (tab, index) {
+        tab.tabIndex = index === 0 ? 0 : -1;
+        tab.addEventListener('click', function () {
+          activateTab(tab.getAttribute('data-stage'), false);
+        });
+        tab.addEventListener('keydown', function (event) {
+          var key = event.key;
+          var nextIdx = -1;
+          if (key === 'ArrowRight') nextIdx = (index + 1) % tabs.length;
+          else if (key === 'ArrowLeft') nextIdx = (index - 1 + tabs.length) % tabs.length;
+          else if (key === 'Home') nextIdx = 0;
+          else if (key === 'End') nextIdx = tabs.length - 1;
+          if (nextIdx !== -1) {
+            event.preventDefault();
+            activateTab(tabs[nextIdx].getAttribute('data-stage'), true);
+          }
+        });
+      });
+
+      /* Global keyboard handler for mobile drawer */
+      document.addEventListener('keydown', function (event) {
+        var isDrawerOpen = mobileDrawer && !mobileDrawer.classList.contains('hidden');
+        if (event.key === 'Escape' && isDrawerOpen) {
+          closeDrawer();
+        }
+      });
+
+      /* Initialize icons on DOMContentLoaded (and immediately if ready) */
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initIcons);
+      } else {
+        initIcons();
+      }
+      window.addEventListener('load', initIcons);
+    })();
+  </script>
+</body>
+</html>

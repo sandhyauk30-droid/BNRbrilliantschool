@@ -1,0 +1,6 @@
+{
+  "name": "BNR Brilliant High School",
+  "description": "BNR Brilliant High School in Film Nagar, Hyderabad — Telangana State Board (SSC), English Medium, Co-Educational Day School established in 2007.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
